@@ -298,23 +298,25 @@ export function Footer() {
             {/* Esquerda: marca */}
             <div className="flex items-center gap-4 w-full xl:w-auto justify-center xl:justify-start">
               <Link
-                href="https://unitec.co.mz"
+                href="https://unitec.ac.mz"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Visitar o site principal da Unitec"
-                className="transition-opacity hover:opacity-80"
+                className="transition-opacity hover:opacity-80 shrink-0"
               >
-                <Image
-                  src={isLanguagePage ? "/images/unitecfooter.png" : "/images/unitecfooter.png"}
-                  alt={isLanguagePage ? "Unitec Academy" : "Unitec Academy"}
-                  width={150}
-                  height={150}
-                  className="h-10 w-auto"
-                />
+                <div className="relative h-10 w-[120px]">
+                  <Image
+                    src="/images/unitecfooter.png"
+                    alt="POLITEC"
+                    fill
+                    sizes="120px"
+                    className="object-contain"
+                  />
+                </div>
               </Link>
               <span className="hidden h-6 w-px bg-white/15 sm:block" />
               <span className="hidden text-xs font-semibold uppercase tracking-[0.2em] text-white/60 sm:block">
-                {isLanguagePage ? "Conectando o presente ao futuro" : "Conectando o presente ao futuro"}
+                Conectando o presente ao futuro
               </span>
             </div>
 

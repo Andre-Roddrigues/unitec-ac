@@ -73,7 +73,7 @@ export function NavbarMobileMenu() {
         onClick={() => setIsOpen((prev) => !prev)}
         aria-expanded={isOpen}
         aria-label={isOpen ? "Fechar menu" : "Abrir menu"}
-        className="flex h-9 w-9 items-center justify-center text-white"
+        className="flex h-9 w-9 items-center justify-center text-[#0A1550]"
       >
         {isOpen ? <X size={22} /> : <Menu size={22} />}
       </button>

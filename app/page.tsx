@@ -14,6 +14,8 @@ import { ModalidadesFormacao } from "@/components/sections/home/Modalidadesforma
 import { BannerEquipa } from "@/components/sections/home/Bannerequipa";
 import { CtaProximoPasso } from "@/components/sections/Ctaproximopasso";
 import { CtaFinal } from "@/components/sections/home/CtaFinal";
+import { BannerPolitec } from "@/components/sections/home/Bannerpolitec";
+
 export default function Page() {
   return (
     <>
@@ -22,21 +24,16 @@ export default function Page() {
         <ModalidadesFormacao />
         <AreasAprendizagem />
         <BannerLanguageCenter />
-        
-        {/* <LanguageCenter /> */}
-        {/* <HomeFeaturedCourses /> */}
         <HomePopularCourses />
         <HomeNewCourses />
-        {/* <JoinOurTeam />  */}
         <WhySubscribe />
         <BannerEquipa />
-        {/* <OurPartners /> */}
         <AboutUs />
         <UnitecBusiness />
         <CtaProximoPasso />
         <Testimonials />
+        <BannerPolitec />
         <CtaFinal />
-      {/* </HomeMotion> */}
     </>
   );
 }
