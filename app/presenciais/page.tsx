@@ -9,6 +9,7 @@ import { getCategories } from "@/actions/categories-actions";
 import { catalogQueryString, parseCatalogParams, toGetCoursesFilters } from "@/lib/catalog";
 import type { Metadata } from "next";
 import { HeroPresencial } from "@/components/hero/hero-course-prensencial";
+import { BannerPolitec } from "@/components/sections/home/Bannerpolitec";
 
 export const metadata: Metadata = {
     title: "Cursos Presenciais | Unitec Academy",
@@ -68,6 +69,8 @@ async function PresencialCoursesCatalog({ searchParams }: CoursesPageProps) {
                 initialKey={catalogQueryString(filters)}
                 initialResult={result}
             />
+                    <BannerPolitec />
+            
         </div>
     );
 }
